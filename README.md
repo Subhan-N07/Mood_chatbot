@@ -1,5 +1,3 @@
-# CineSage
-
 # Mood AI Agent
 
 A Streamlit conversational web application built with **LangChain** and **Google Gemini** that lets users switch between distinct personality modes (**Angry**, **Funny**, and **Sad**) with safe API-key resolution, transient-error retries, and model fallback for Streamlit Community Cloud deployment.
